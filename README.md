@@ -68,6 +68,10 @@ Visual Studio Code
 
 ![Registration Confirmation](output/success.png)
 
+### FIGMA PROTOTYPE
+
+![Figma Prototype](output/figma.png)
+
 ## LIVE WEBSITE:
 
 [Campus Connect - Event Registration](https://dhanu-sri10.github.io/Figma/)
